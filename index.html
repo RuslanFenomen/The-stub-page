@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Frcon.uz — Скоро</title>
+    <style>
+        *,
+        *::after,
+        *::before {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        :root {
+            --bg: #f6fbff;
+            --card: #ffffff;
+            --accent: #0b66ff;
+            --muted: #6b7280;
+            --shadow: 0 8px 30px rgba(11, 102, 255, 0.06);
+            --radius: 16px;
+            --sm-radius: 10px;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        body {
+            height: 100vh;
+        }
+
+        body {
+            margin: 0;
+            background: rgba(11, 100, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            color: #0f1724;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 900px;
+            background: var(--card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 34px;
+            display: grid;
+            grid-template-columns: 1fr .8fr;
+            gap: 22px;
+            align-items: center;
+        }
+
+        .left h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            margin: 0 0 14px 0;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .smile {
+            font-size: 20px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        ul.features {
+            margin: 14px 0 18px 0;
+            padding-left: 20px;
+            color: #0b1220;
+        }
+
+        ul.features li {
+            margin: 8px 0;
+            line-height: 1.4;
+        }
+
+        .cta {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 6px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            background: linear-gradient(90deg, var(--accent), #0053d1);
+            color: white;
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            box-shadow: 0 6px 18px rgba(11, 102, 255, 0.12);
+            transition: transform .14s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .link-ghost {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .right {
+            text-align: center;
+            padding: 18px;
+            border-radius: var(--sm-radius);
+            background: linear-gradient(180deg, rgba(11, 102, 255, 0.1), rgba(3, 155, 135, 0.01));
+            font-size: 14px;
+            color: var(--muted);
+            position: relative;
+        }
+
+        .newyear {
+            position: absolute;
+            transform: rotate(15deg);
+            right: -17px;
+            top: -8px;
+        }
+
+        .img {
+            max-width: 100%;
+        }
+
+        .right .dev {
+            margin-top: 12px;
+            font-size: 13px;
+            color: #243043;
+        }
+
+        footer.small {
+            grid-column: 1/-1;
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 13px;
+            text-align: center;
+        }
+
+        @media (max-width: 900px) {
+            body {
+                height: 100%;
+            }
+
+            .card {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+
+            .left {
+                text-align: center;
+            }
+
+            ul.features {
+                list-style: none;
+                padding: 0;
+            }
+
+            .right {
+                order: -1;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            .cta {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            ul.features li {
+                border-top: 1px solid #000;
+            }
+
+            ul.features li:last-child {
+                border-bottom: 1px solid #000;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card" role="region" aria-label="Заглушка сайт">
+        <div class="left">
+            <h1>Готовим для вас что-то важное…</h1>
+            <p class="subtitle">Совсем скоро заработает новый сайт бухгалтерских услуг компании
+                <strong style="font-size: 18px;">Frcon.uz.</strong> <br>
+                <span class="smile"><b>Улыбнитесь! А с цифрами мы разберёмся 😊</b></span>
+            </p>
+
+            <ul class="features" aria-hidden="false">
+                <li>Получите живую консультацию бухгалтера.</li>
+                <li>Закажите ведение учёта и отчётность «под ключ».</li>
+                <li>Посмотрите удобные тарифы и сравните сервисы.</li>
+                <li>Быстрая связь с нашим специалистом в один клик.</li>
+            </ul>
+
+            <div class="cta">
+                <a class="btn" href="#!" target="_blank" rel="noopener">Написать в
+                    Telegram</a>
+                <a class="btn" href="#!">Позвонить</a>
+            </div>
+        </div>
+
+        <div class="right" aria-hidden="false">
+            <img class="newyear" src="newyear.png" alt="newyear">
+            <img class="img" src="coding&design.gif" alt="">
+            <div><strong>Запуск уже близко!</strong></div>
+        </div>
+
+        <footer class="small">
+            © <span id="year"></span> Frcon.uz — Все права защищены <br>
+            <div class="dev">
+                Связаться с разработчиком сайтов:
+                <a href="https://t.me/rslnmv" class="link-ghost" target="_blank" rel="noopener">
+                    t.me/rslnmv
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // автообновление года
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
